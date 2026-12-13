@@ -33,7 +33,7 @@ A cross-platform service marketplace built with **Flutter (Mobile & Web)** and p
 
 | Authentication | Login/Sign Up |
 | :---: | :---: |
-| <img src="assets/mobile_auth.jpeg" alt="Mobile Login Screen" width="260"/> | <img src="assets/mobile_auth_2.jpeg" alt="Mobile Sign Up Screen" width="260"/> |
+| <img src="assets/mobile_auth.png" alt="Mobile Login Screen" width="260"/> | <img src="assets/mobile_auth_2.png" alt="Mobile Sign Up Screen" width="260"/> |
 
 | Profile Tab | Account Page |
 | :---: | :---: |
